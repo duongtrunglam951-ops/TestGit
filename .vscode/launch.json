@@ -1,0 +1,284 @@
+{
+  "configurations": [
+    {
+      "type": "java",
+      "name": "baitap8",
+      "request": "launch",
+      "mainClass": "BaiTapBASICkieuFORM.baitap8",
+      "projectName": "cpp_7751bc8a"
+    },
+    {
+      "type": "java",
+      "name": "Mainclass",
+      "request": "launch",
+      "mainClass": "do_an.Mainclass",
+      "projectName": "do_an"
+    },
+    {
+      "type": "java",
+      "name": "Mainclass",
+      "request": "launch",
+      "mainClass": "do_an.Mainclass",
+      "projectName": "cpp_7751bc8a"
+    },
+    {
+      "type": "java",
+      "name": "testncc",
+      "request": "launch",
+      "mainClass": "do_an.testncc",
+      "projectName": "cpp_7751bc8a"
+    },
+    {
+      "type": "java",
+      "name": "Mainclass1",
+      "request": "launch",
+      "mainClass": "do_an.Mainclass1",
+      "projectName": "cpp_7751bc8a"
+    },
+    {
+      "type": "java",
+      "name": "MainAoKhoac",
+      "request": "launch",
+      "mainClass": "do_an.MainAoKhoac",
+      "projectName": "cpp_7751bc8a"
+    },
+    {
+      "type": "java",
+      "name": "testmahang",
+      "request": "launch",
+      "mainClass": "OOP.do_an.testmahang",
+      "projectName": "cpp_7751bc8a"
+    },
+    {
+      "type": "java",
+      "name": "testncc",
+      "request": "launch",
+      "mainClass": "OOP.do_an.testncc",
+      "projectName": "cpp_7751bc8a"
+    },
+    {
+      "type": "java",
+      "name": "test",
+      "request": "launch",
+      "mainClass": "OOP.do_an.test",
+      "projectName": "cpp_7751bc8a"
+    },
+    {
+      "type": "java",
+      "name": "testAo",
+      "request": "launch",
+      "mainClass": "OOP.do_an.testAo",
+      "projectName": "cpp_7751bc8a"
+    },
+    {
+      "type": "java",
+      "name": "SinhVienChinhQuyTest",
+      "request": "launch",
+      "mainClass": "SinhVienChinhQuyTest",
+      "projectName": "cpp_7751bc8a"
+    },
+    {
+      "type": "java",
+      "name": "SinhVienTest",
+      "request": "launch",
+      "mainClass": "SinhVienTest",
+      "projectName": "cpp_7751bc8a"
+    },
+    {
+      "type": "java",
+      "name": "testMeo",
+      "request": "launch",
+      "mainClass": "testMeo",
+      "projectName": "cpp_7751bc8a"
+    },
+    {
+      "type": "java",
+      "name": "testHocSinh",
+      "request": "launch",
+      "mainClass": "testHocSinh",
+      "projectName": "cpp_7751bc8a"
+    },
+    {
+      "type": "java",
+      "name": "DiemMau",
+      "request": "launch",
+      "mainClass": "DiemMau",
+      "projectName": "cpp_7751bc8a"
+    },
+    {
+      "type": "java",
+      "name": "DiemMauTest",
+      "request": "launch",
+      "mainClass": "DiemMauTest",
+      "projectName": "cpp_7751bc8a"
+    },
+    {
+      "type": "java",
+      "name": "b1",
+      "request": "launch",
+      "mainClass": "b1",
+      "projectName": "cpp_7751bc8a"
+    },
+    {
+      "type": "java",
+      "name": "Test",
+      "request": "launch",
+      "mainClass": "Test",
+      "projectName": "cpp_7751bc8a"
+    },
+    {
+      "type": "java",
+      "name": "test",
+      "request": "launch",
+      "mainClass": "test",
+      "projectName": "cpp_7751bc8a"
+    },
+    {
+      "type": "java",
+      "name": "SoNguyen",
+      "request": "launch",
+      "mainClass": "SoNguyen",
+      "projectName": "cpp_7751bc8a"
+    },
+    {
+      "type": "java",
+      "name": "testHCN",
+      "request": "launch",
+      "mainClass": "testHCN",
+      "projectName": "cpp_7751bc8a"
+    },
+    {
+      "type": "java",
+      "name": "lopsv",
+      "request": "launch",
+      "mainClass": "lopsv",
+      "projectName": "cpp_7751bc8a"
+    },
+    {
+      "type": "java",
+      "name": "TestSinhVien",
+      "request": "launch",
+      "mainClass": "TestSinhVien",
+      "projectName": "cpp_7751bc8a"
+    },
+    {
+      "type": "java",
+      "name": "TestDiem",
+      "request": "launch",
+      "mainClass": "TestDiem",
+      "projectName": "cpp_7751bc8a"
+    },
+    {
+      "type": "java",
+      "name": "DanhSachSinhVien1",
+      "request": "launch",
+      "mainClass": "DanhSachSinhVien1",
+      "projectName": "cpp_7751bc8a"
+    },
+    {
+      "type": "java",
+      "name": "Testsinhvien",
+      "request": "launch",
+      "mainClass": "Testsinhvien",
+      "projectName": "cpp_7751bc8a"
+    },
+    {
+      "name": "C/C++: g++.exe build and debug active file",
+      "type": "cppdbg",
+      "request": "launch",
+      "program": "${fileDirname}\\${fileBasenameNoExtension}.exe",
+      "args": [],
+      "stopAtEntry": false,
+      "cwd": "${fileDirname}",
+      "environment": [],
+      "externalConsole": true,
+      "MIMode": "gdb",
+      "miDebuggerPath": "C:\\msys64\\mingw64\\bin\\gdb.exe",
+      "setupCommands": [
+        {
+          "description": "Enable pretty-printing for gdb",
+          "text": "-enable-pretty-printing",
+          "ignoreFailures": true
+        },
+        {
+          "description": "Set Disassembly Flavor to Intel",
+          "text": "-gdb-set disassembly-flavor intel",
+          "ignoreFailures": true
+        }
+      ],
+      "preLaunchTask": "C/C++: g++.exe build active file"
+    },
+    {
+      "name": "C/C++: gcc.exe build and debug active file",
+      "type": "cppdbg",
+      "request": "launch",
+      "program": "${fileDirname}\\${fileBasenameNoExtension}.exe",
+      "args": [],
+      "stopAtEntry": false,
+      "cwd": "${fileDirname}",
+      "environment": [],
+      "externalConsole": true,
+      "MIMode": "gdb",
+      "miDebuggerPath": "C:\\msys64\\mingw64\\bin\\gdb.exe",
+      "setupCommands": [
+        {
+          "description": "Enable pretty-printing for gdb",
+          "text": "-enable-pretty-printing",
+          "ignoreFailures": true
+        },
+        {
+          "description": "Set Disassembly Flavor to Intel",
+          "text": "-gdb-set disassembly-flavor intel",
+          "ignoreFailures": true
+        }
+      ],
+      "preLaunchTask": "C/C++: gcc.exe build active file"
+    },
+    {
+      "name": "C/C++: cpp.exe build and debug active file",
+      "type": "cppdbg",
+      "request": "launch",
+      "program": "${fileDirname}\\${fileBasenameNoExtension}.exe",
+      "args": [],
+      "stopAtEntry": false,
+      "cwd": "${fileDirname}",
+      "environment": [],
+      "externalConsole": false,
+      "MIMode": "gdb",
+      "miDebuggerPath": "C:\\msys64\\mingw64\\bin\\gdb.exe",
+      "setupCommands": [
+        {
+          "description": "Enable pretty-printing for gdb",
+          "text": "-enable-pretty-printing",
+          "ignoreFailures": true
+        },
+        {
+          "description": "Set Disassembly Flavor to Intel",
+          "text": "-gdb-set disassembly-flavor intel",
+          "ignoreFailures": true
+        }
+      ],
+      "preLaunchTask": "C/C++: cpp.exe build active file"
+    },
+    {
+      "name": "C/C++ Runner: Debug Session",
+      "type": "cppdbg",
+      "request": "launch",
+      "args": [],
+      "stopAtEntry": false,
+      "externalConsole": true,
+      "cwd": "d:/cpp/OS",
+      "program": "d:/cpp/OS/build/Debug/outDebug",
+      "MIMode": "gdb",
+      "miDebuggerPath": "gdb",
+      "setupCommands": [
+        {
+          "description": "Enable pretty-printing for gdb",
+          "text": "-enable-pretty-printing",
+          "ignoreFailures": true
+        }
+      ]
+    }
+  ],
+  "version": "2.0.0"
+}

@@ -1,0 +1,8 @@
+15 quat tran 12 16 192
+16 quat dien 11 18 198
+1 quat tran 12 15 180
+2 quat dien 6 14 84
+12 quat tran 15 16 240
+16 quat dien 12 32 384
+12 quat tran 16 12 192
+123 quat dien 256 654 167424

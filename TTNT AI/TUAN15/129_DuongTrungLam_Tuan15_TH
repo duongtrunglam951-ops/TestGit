@@ -1,0 +1,89 @@
+#include <iostream>
+#include <vector>
+#include <cmath>
+using namespace std;
+struct Diem {
+    double x, y;
+};
+double KhoangCach(const Diem& a, const Diem& b) {
+    return sqrt((a.x - b.x) * (a.x - b.x) + (a.y - b.y) * (a.y - b.y));
+}
+void PhanCum(const vector<Diem>& ds, const vector<Diem>& tam, vector<int>& nhan) {
+    int n = ds.size(), k = tam.size();
+    for (int i = 0; i < n; ++i) {
+        double best = 1e300;
+        for (int j = 0; j < k; ++j) {
+            double d = KhoangCach(ds[i], tam[j]);
+            if (d < best) {
+                best = d;
+                nhan[i] = j;
+            }
+        }
+    }
+}
+void CapNhatTamCum(const vector<Diem>& ds, vector<Diem>& tam, const vector<int>& nhan) {
+    int n = ds.size(), k = tam.size();
+    vector<int> cnt(k, 0);
+    vector<double> sumX(k, 0), sumY(k, 0);
+    for (int i = 0; i < n; ++i) {
+        int c = nhan[i];
+        cnt[c]++;
+        sumX[c] += ds[i].x;
+        sumY[c] += ds[i].y;
+    }
+    for (int j = 0; j < k; ++j) {
+        if (cnt[j] > 0) {
+            tam[j].x = sumX[j] / cnt[j];
+            tam[j].y = sumY[j] / cnt[j];
+        }
+    }
+}
+
+int main() {
+    int n, k;
+    cout << "Nhap: " << endl;
+    cin >> n >> k;
+    vector<Diem> ds(n), tam(k);
+    for (int i = 0; i < n; ++i)
+        cin >> ds[i].x >> ds[i].y;
+    for (int j = 0; j < k; ++j)
+        cin >> tam[j].x >> tam[j].y;
+    vector<int> nhan(n, 0);
+    vector<Diem> tamCu(k);
+    const double epsilon = 1e-6;
+    const int maxEpochs = 100;
+    int epochs = 0;
+    while (true) {
+        tamCu = tam;
+        PhanCum(ds, tam, nhan);
+        CapNhatTamCum(ds, tam, nhan);
+        epochs++;
+
+        bool hoiTu = true;
+        for (int j = 0; j < k; ++j) {
+            if (KhoangCach(tamCu[j], tam[j]) > epsilon) {
+                hoiTu = false;
+                break;
+            }
+        }
+        if (hoiTu || epochs >= maxEpochs) {
+            break;
+        }
+    }
+    vector<vector<char>> nhom(k);
+    for (int i = 0; i < n; ++i) {
+        char label = char('A' + i);
+        nhom[nhan[i]].push_back(label);
+    }
+    cout << "Ket qua phan cum sau " << epochs << " lan lap:" << endl;
+    for (int j = 0; j < k; ++j) {
+        cout << "Cum " << (j + 1) << ": ";
+        for (size_t t = 0; t < nhom[j].size(); ++t) {
+            cout << nhom[j][t];
+            if (t + 1 < nhom[j].size())
+                cout << ", ";
+        }
+        cout << "\n";
+    }
+    return 0;
+}

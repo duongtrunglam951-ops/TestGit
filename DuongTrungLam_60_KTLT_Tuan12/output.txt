@@ -1,0 +1,48 @@
+Dong 1:
+Tong: 81030
+Lon nhat: 29162
+Nho nhat: 4627
+Dong 2:
+Tong: 72679
+Lon nhat: 19625
+Nho nhat: 7517
+Dong 3:
+Tong: 116799
+Lon nhat: 31420
+Nho nhat: 17436
+Dong 4:
+Tong: 88802
+Lon nhat: 32762
+Nho nhat: 1057
+Dong 5:
+Tong: 79940
+Lon nhat: 22768
+Nho nhat: 10990
+Cot 1:
+Tong: 71289
+Lon nhat: 30719
+Nho nhat: 4627
+Cot 2:
+Tong: 90041
+Lon nhat: 25185
+Nho nhat: 14830
+Cot 3:
+Tong: 85263
+Lon nhat: 29162
+Nho nhat: 1057
+Cot 4:
+Tong: 119486
+Lon nhat: 32762
+Nho nhat: 14289
+Cot 5:
+Tong: 73171
+Lon nhat: 31420
+Nho nhat: 7581
+Tong cong:
+Tong: 439250
+Sap xep tu nho den lon:
+1057 4627 7517 7581 7641 
+10990 12611 13918 14289 14830 
+16073 16623 17330 17436 17498 
+17921 19625 22768 24830 24837 
+25185 29162 30719 31420 32762 

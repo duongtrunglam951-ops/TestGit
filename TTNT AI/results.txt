@@ -1,0 +1,19 @@
+Bubble Sort - File: input1.txt - Số phần tử: 10 - Thời gian: 0.0023 ms - Độ phức tạp : O(n^2)
+Selection Sort - File: input1.txt - Số phần tử: 10 - Thời gian: 0.0014 ms - Độ phức tạp : O(n^2)
+Insertion Sort - File: input1.txt - Số phần tử: 10 - Thời gian: 0.0011 ms - Độ phức tạp : O(n^2)
+Quick Sort - File: input1.txt - Số phần tử: 10 - Thời gian: 0.0016 ms - Độ phức tạp : O(nlogn)
+
+Bubble Sort - File: input2.txt - Số phần tử: 100 - Thời gian: 0.0626 ms - Độ phức tạp : O(n^2)
+Selection Sort - File: input2.txt - Số phần tử: 100 - Thời gian: 0.0386 ms - Độ phức tạp : O(n^2)
+Insertion Sort - File: input2.txt - Số phần tử: 100 - Thời gian: 0.0173 ms - Độ phức tạp : O(n^2)
+Quick Sort - File: input2.txt - Số phần tử: 100 - Thời gian: 0.0112 ms - Độ phức tạp : O(nlogn)
+
+Bubble Sort - File: input3.txt - Số phần tử: 500 - Thời gian: 1.4618 ms - Độ phức tạp : O(n^2)
+Selection Sort - File: input3.txt - Số phần tử: 500 - Thời gian: 0.5996 ms - Độ phức tạp : O(n^2)
+Insertion Sort - File: input3.txt - Số phần tử: 500 - Thời gian: 0.2959 ms - Độ phức tạp : O(n^2)
+Quick Sort - File: input3.txt - Số phần tử: 500 - Thời gian: 0.066 ms - Độ phức tạp : O(nlogn)
+
+Bubble Sort - File: input4.txt - Số phần tử: 5000 - Thời gian: 67.6894 ms - Độ phức tạp : O(n^2)
+Selection Sort - File: input4.txt - Số phần tử: 5000 - Thời gian: 33.3698 ms - Độ phức tạp : O(n^2)
+Insertion Sort - File: input4.txt - Số phần tử: 5000 - Thời gian: 16.0487 ms - Độ phức tạp : O(n^2)
+Quick Sort - File: input4.txt - Số phần tử: 5000 - Thời gian: 0.7185 ms - Độ phức tạp : O(nlogn)
